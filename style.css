@@ -1,17 +1,14 @@
-:root {
-    font-family: "Alice", serif;
-    line-height: 150%;
-    color: #573A37;
-}
+
+
 
 
 body {
     background-image: url(assets/bg.jpg);
-    background-size: cover; /*cobre a area visivel*/
+    background-size: cover;
     }
 
 #page {
-    box-sizing: border-box; /*para tirar o padrao da caixa*/
+    box-sizing: border-box;
     width: 800px;
     padding: 24px;
     background-color: #F0E8C2;
@@ -21,15 +18,36 @@ body {
 
 img {
     border-radius: 16px;
+    width: 100%;
+}
+
+main {
+    padding: 24px;
+}
+
+section + section {
+    margin-top: 24px;
+}
+
+#about p + p {
+    margin-top: 12px;
 }
 
 h1 {
     line-height: 140%;
     font-size: 40px;
-    color: #291B1A;
 }
 
 h2 {
     font-size: 24px;
+}
+
+h1, h2 {
+    margin-bottom: 4px;
     color: #291B1A;
+    line-height: 150%;
+}
+
+ul {
+    padding-left: 24px;
 }
